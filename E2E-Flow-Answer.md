@@ -1,11 +1,3 @@
-# 🤖 Research Paper RAG System
-
-A sophisticated Retrieval-Augmented Generation (RAG) system specifically designed for academic research papers. This system combines semantic search, advanced metadata extraction, and state-of-the-art language models to provide intelligent, well-sourced answers to research questions.
-
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://python.org)
-[![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_Database-green)](https://chromadb.ai)
-[![Anthropic](https://img.shields.io/badge/Anthropic-Claude_Sonnet_4-orange)](https://anthropic.com)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 🎯 Features
 
